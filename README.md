@@ -11,6 +11,7 @@ This is my first personal website, built entirely with **HTML5**.
 The goal was simple: practise the fundamentals of HTML by creating a webpage that introduces me, showcases photographs, and connects visitors to my social media platforms.
 
 Every developer starts somewhere. This is one of my starting points.
+view: https://deluxe-churros-ff8513.netlify.app/
 
 ## ✨ Features
 
